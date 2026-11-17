@@ -1,4 +1,6 @@
 [
+  {"playerId":"player-042","name":"大貫 琉偉","nameEn":"Rui Onuki","number":42,"position":"MF","dateOfBirth":"2008-04-09","height":169,"weight":66,"preferredFoot":"RIGHT","nationality":"日本","imagePath":"","active":true},
+  {"playerId":"player-044","name":"平島 大悟","nameEn":"Daigo Hirashima","number":44,"position":"MF","dateOfBirth":"2008-06-17","height":167,"weight":62,"preferredFoot":"RIGHT","nationality":"日本","imagePath":"","active":true},
   {"playerId":"player-032","name":"松本 遥翔","nameEn":"Haruto Matsumoto","number":32,"position":"DF","dateOfBirth":"2006-09-29","height":176,"weight":73,"preferredFoot":"RIGHT","nationality":"日本","imagePath":"","active":true},
   {"playerId":"player-001","name":"早川 友基","nameEn":"Tomoki Hayakawa","number":1,"position":"GK","dateOfBirth":"1999-03-03","height":187,"weight":81,"preferredFoot":"RIGHT","nationality":"日本","imagePath":"","active":true},
   {"playerId":"player-021","name":"山田 大樹","nameEn":"Taiki Yamada","number":21,"position":"GK","dateOfBirth":"2002-01-08","height":192,"weight":90,"preferredFoot":"LEFT","nationality":"日本","imagePath":"","active":true},

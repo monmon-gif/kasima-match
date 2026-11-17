@@ -4,18 +4,63 @@
   "competition": "2026/27JリーグYBCルヴァンカップ",
   "round": "プライムラウンド 準々決勝 第2戦",
   "date": "2026-11-15",
-  "kickoffTime": "15:00",
+  "kickoffTime": "15:03",
   "venue": "メルカリスタジアム",
   "homeAway": "HOME",
   "opponent": { "opponentId": "yokohama-f-marinos", "name": "横浜F・マリノス" },
-  "status": "SCHEDULED",
+  "status": "FINISHED",
   "matchDuration": 90,
-  "score": null,
-  "result": null,
-  "attendance": null,
-  "goals": [],
-  "startingPlayers": [],
-  "substitutePlayers": [],
-  "substitutions": [],
-  "cards": []
+  "score": { "kashima": 3, "opponent": 2 },
+  "result": "WIN",
+  "attendance": 13813,
+  "goals": [
+    { "minute": 2, "additionalTime": null, "team": "KASHIMA", "scorerPlayerId": "player-027", "assistPlayerId": "player-055", "goalType": "NORMAL" },
+    { "minute": 47, "additionalTime": null, "team": "OPPONENT", "scorerPlayerId": null, "assistPlayerId": null, "goalType": "NORMAL" },
+    { "minute": 56, "additionalTime": null, "team": "KASHIMA", "scorerPlayerId": "player-055", "assistPlayerId": null, "goalType": "NORMAL" },
+    { "minute": 86, "additionalTime": null, "team": "OPPONENT", "scorerPlayerId": null, "assistPlayerId": null, "goalType": "PENALTY" },
+    { "minute": 90, "additionalTime": 4, "team": "KASHIMA", "scorerPlayerId": "player-077", "assistPlayerId": null, "goalType": "NORMAL" }
+  ],
+  "startingPlayers": [
+    { "playerId": "player-021", "position": "GK" },
+    { "playerId": "player-025", "position": "DF" },
+    { "playerId": "player-055", "position": "DF" },
+    { "playerId": "player-005", "position": "DF" },
+    { "playerId": "player-007", "position": "DF" },
+    { "playerId": "player-006", "position": "MF" },
+    { "playerId": "player-008", "position": "MF" },
+    { "playerId": "player-027", "position": "MF" },
+    { "playerId": "player-017", "position": "MF" },
+    { "playerId": "player-024", "position": "MF" },
+    { "playerId": "player-009", "position": "FW" }
+  ],
+  "substitutePlayers": [
+    { "playerId": "player-029", "entered": false },
+    { "playerId": "player-004", "entered": true },
+    { "playerId": "player-023", "entered": true },
+    { "playerId": "player-028", "entered": false },
+    { "playerId": "player-032", "entered": true },
+    { "playerId": "player-010", "entered": true },
+    { "playerId": "player-042", "entered": false },
+    { "playerId": "player-044", "entered": false },
+    { "playerId": "player-077", "entered": true }
+  ],
+  "substitutions": [
+    { "minute": 34, "additionalTime": null, "playerOutId": "player-025", "playerInId": "player-023" },
+    { "minute": 68, "additionalTime": null, "playerOutId": "player-017", "playerInId": "player-077" },
+    { "minute": 90, "additionalTime": null, "playerOutId": "player-024", "playerInId": "player-010" },
+    { "minute": 90, "additionalTime": null, "playerOutId": "player-027", "playerInId": "player-032" },
+    { "minute": 90, "additionalTime": null, "playerOutId": "player-008", "playerInId": "player-004" }
+  ],
+  "cards": [
+    { "minute": 27, "additionalTime": null, "team": "KASHIMA", "playerId": "player-008", "type": "YELLOW" },
+    { "minute": 28, "additionalTime": null, "team": "OPPONENT", "playerId": null, "type": "YELLOW" },
+    { "minute": 39, "additionalTime": null, "team": "KASHIMA", "playerId": "player-023", "type": "YELLOW" },
+    { "minute": 40, "additionalTime": null, "team": "OPPONENT", "playerId": null, "type": "YELLOW" }
+  ],
+  "authorComment": {
+    "summary": "二度追いつかれても、最後はチャヴリッチ！ホームでも3-2で勝ち切り、2戦合計6-4で準決勝進出。苦しい試合をものにした勝負強さがうれしい。",
+    "goodPoint": "松村の冷静なループに、植田の1ゴール1アシスト。山田も2試合を通していいパフォーマンスだったと個人的には感じた。4失点のうち2点はPKで、どちらも飛ぶ方向は合っていた。失点数だけでは見えない好セーブが、準決勝進出を支えてくれたと思う。締めは途中出場のチャヴリッチが自ら奪って決勝点！",
+    "badPoint": "先制後に押し込まれる時間が長く、後半開始直後と終盤に追いつかれたのは課題。リードした時間帯にもう少しボールを落ち着かせたい。小池の負傷交代も心配。",
+    "expectation": "山田にはもっと出場のチャンスを与えてもいいのではないか。今回の2試合で見せたプレーを、これからも見たい。この粘り強さをリーグ戦にもつなげ、連戦の疲れをしっかり取って、次のホーム清水戦も勝利を。"
+  }
 }
