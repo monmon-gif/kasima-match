@@ -1,0 +1,167 @@
+{
+  "matchId": "match-2026-028",
+  "season": 2026,
+  "competition": "2026/27 AFCチャンピオンズリーグElite",
+  "round": "リーグステージ 第4節 東地区",
+  "date": "2026-11-04",
+  "kickoffTime": "21:16",
+  "venue": "ブリーラム・スタジアム",
+  "homeAway": "AWAY",
+  "opponent": {
+    "opponentId": "buriram-united",
+    "name": "ブリーラム・ユナイテッド"
+  },
+  "status": "FINISHED",
+  "matchDuration": 90,
+  "score": {
+    "kashima": 0,
+    "opponent": 0
+  },
+  "result": "DRAW",
+  "attendance": 18090,
+  "goals": [],
+  "startingPlayers": [
+    {
+      "playerId": "player-001",
+      "position": "GK"
+    },
+    {
+      "playerId": "player-004",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-023",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-028",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-032",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-006",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-014",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-024",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-035",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-030",
+      "position": "FW"
+    },
+    {
+      "playerId": "player-034",
+      "position": "FW"
+    }
+  ],
+  "substitutePlayers": [
+    {
+      "playerId": "player-021",
+      "entered": false
+    },
+    {
+      "playerId": "player-029",
+      "entered": false
+    },
+    {
+      "playerId": "player-007",
+      "entered": true
+    },
+    {
+      "playerId": "player-045",
+      "entered": false
+    },
+    {
+      "playerId": "player-055",
+      "entered": false
+    },
+    {
+      "playerId": "player-008",
+      "entered": true
+    },
+    {
+      "playerId": "player-027",
+      "entered": true
+    },
+    {
+      "playerId": "player-042",
+      "entered": false
+    },
+    {
+      "playerId": "player-044",
+      "entered": false
+    },
+    {
+      "playerId": "player-009",
+      "entered": true
+    },
+    {
+      "playerId": "player-017",
+      "entered": true
+    },
+    {
+      "playerId": "player-047",
+      "entered": false
+    }
+  ],
+  "substitutions": [
+    {
+      "minute": 46,
+      "additionalTime": null,
+      "playerOutId": "player-032",
+      "playerInId": "player-027"
+    },
+    {
+      "minute": 56,
+      "additionalTime": null,
+      "playerOutId": "player-034",
+      "playerInId": "player-009"
+    },
+    {
+      "minute": 56,
+      "additionalTime": null,
+      "playerOutId": "player-030",
+      "playerInId": "player-017"
+    },
+    {
+      "minute": 66,
+      "additionalTime": null,
+      "playerOutId": "player-014",
+      "playerInId": "player-008"
+    },
+    {
+      "minute": 71,
+      "additionalTime": null,
+      "playerOutId": "player-028",
+      "playerInId": "player-007"
+    }
+  ],
+  "cards": [
+    {
+      "minute": 63,
+      "additionalTime": null,
+      "team": "KASHIMA",
+      "playerId": "player-024",
+      "type": "YELLOW"
+    },
+    {
+      "minute": 86,
+      "additionalTime": null,
+      "team": "OPPONENT",
+      "playerId": null,
+      "type": "YELLOW"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "matchId": "match-2026-029",
+  "season": 2026,
+  "competition": "2026/27 AFCチャンピオンズリーグElite",
+  "round": "リーグステージ 第5節 東地区",
+  "date": "2026-11-25",
+  "kickoffTime": "19:00",
+  "venue": "カシマサッカースタジアム",
+  "homeAway": "HOME",
+  "opponent": {
+    "opponentId": "jeonbuk-hyundai-motors",
+    "name": "全北現代モータース"
+  },
+  "status": "FINISHED",
+  "matchDuration": 90,
+  "score": {
+    "kashima": 3,
+    "opponent": 0
+  },
+  "result": "WIN",
+  "attendance": 4691,
+  "goals": [
+    {
+      "minute": 17,
+      "additionalTime": null,
+      "team": "KASHIMA",
+      "scorerPlayerId": "player-007",
+      "assistPlayerId": null,
+      "goalType": "FREE_KICK"
+    },
+    {
+      "minute": 60,
+      "additionalTime": null,
+      "team": "KASHIMA",
+      "scorerPlayerId": "player-004",
+      "assistPlayerId": "player-055",
+      "goalType": "NORMAL"
+    },
+    {
+      "minute": 73,
+      "additionalTime": null,
+      "team": "KASHIMA",
+      "scorerPlayerId": "player-040",
+      "assistPlayerId": "player-023",
+      "goalType": "NORMAL"
+    }
+  ],
+  "startingPlayers": [
+    {
+      "playerId": "player-001",
+      "position": "GK"
+    },
+    {
+      "playerId": "player-004",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-007",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-023",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-055",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-006",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-010",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-017",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-027",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-009",
+      "position": "FW"
+    },
+    {
+      "playerId": "player-077",
+      "position": "FW"
+    }
+  ],
+  "substitutePlayers": [
+    {
+      "playerId": "player-021",
+      "entered": false
+    },
+    {
+      "playerId": "player-029",
+      "entered": false
+    },
+    {
+      "playerId": "player-005",
+      "entered": false
+    },
+    {
+      "playerId": "player-028",
+      "entered": false
+    },
+    {
+      "playerId": "player-032",
+      "entered": true
+    },
+    {
+      "playerId": "player-008",
+      "entered": true
+    },
+    {
+      "playerId": "player-024",
+      "entered": true
+    },
+    {
+      "playerId": "player-042",
+      "entered": false
+    },
+    {
+      "playerId": "player-044",
+      "entered": false
+    },
+    {
+      "playerId": "player-030",
+      "entered": true
+    },
+    {
+      "playerId": "player-034",
+      "entered": false
+    },
+    {
+      "playerId": "player-040",
+      "entered": true
+    }
+  ],
+  "substitutions": [
+    {
+      "minute": 72,
+      "additionalTime": null,
+      "playerOutId": "player-017",
+      "playerInId": "player-040"
+    },
+    {
+      "minute": 72,
+      "additionalTime": null,
+      "playerOutId": "player-010",
+      "playerInId": "player-008"
+    },
+    {
+      "minute": 78,
+      "additionalTime": null,
+      "playerOutId": "player-077",
+      "playerInId": "player-032"
+    },
+    {
+      "minute": 78,
+      "additionalTime": null,
+      "playerOutId": "player-027",
+      "playerInId": "player-024"
+    },
+    {
+      "minute": 86,
+      "additionalTime": null,
+      "playerOutId": "player-009",
+      "playerInId": "player-030"
+    }
+  ],
+  "cards": [
+    {
+      "minute": 38,
+      "additionalTime": null,
+      "team": "OPPONENT",
+      "playerId": null,
+      "type": "YELLOW"
+    },
+    {
+      "minute": 90,
+      "additionalTime": 2,
+      "team": "OPPONENT",
+      "playerId": null,
+      "type": "YELLOW"
+    },
+    {
+      "minute": 90,
+      "additionalTime": 2,
+      "team": "KASHIMA",
+      "playerId": "player-032",
+      "type": "YELLOW"
+    }
+  ]
+}

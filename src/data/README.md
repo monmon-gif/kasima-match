@@ -1,5 +1,12 @@
 # JSONデータの書き方
 
+## 2026年11月26日の更新
+
+- 順位表は[Jリーグ公式順位表](https://www.jleague.jp/j1/standings/2026-27/)の2026年11月25日21:59更新（第16節の11月25日開催分終了時点）に基づき、全20クラブの勝敗・得失点を反映。
+- `match-2026-020`: [鹿島公式記録](https://www.antlers.co.jp/blogs/games/20260616132618)と[Jリーグ公式記録](https://www.jleague.jp/match/j1/2026/112002/)に基づき、清水戦の結果を反映。
+- `match-2026-027`・`match-2026-028`・`match-2026-029`: 鹿島公式の[コンアン・ハノイ戦](https://www.antlers.co.jp/blogs/games/20261013191526)、[ブリーラム戦](https://www.antlers.co.jp/blogs/games/20261104191501)、[全北現代戦](https://www.antlers.co.jp/blogs/games/20261125190013)の試合記録に基づき追加。アウェイ2試合の入場者数はFotMobの[コンアン・ハノイ戦](https://www.fotmob.com/matches/kashima-antlers-vs-cong-ha-noi/2fxuvwb6)と[ブリーラム戦](https://www.fotmob.com/matches/kashima-antlers-vs-buriram-united/6lyt7z5)を参照。
+- ブリーラム戦の控え選手として倉橋幸暉と髙木瑛人を追加。[鹿島公式選手一覧](https://www.antlers.co.jp/pages/players-profile)とJFAの[倉橋](https://jfa.jp/national_team/u17_2026/member/KURAHASHI_Koki.html)・[髙木](https://www.jfa.jp/national_team/u17_2026/member/TAKAKI_Eito.html)のプロフィールを参照。
+
 ## 2026年11月17日の更新
 
 - `match-2026-026`: [鹿島公式記録](https://www.antlers.co.jp/blogs/games/20261115150040)と[Jリーグ公式記録](https://www.jleague.jp/match/leaguecup/2026/111503/)に基づき、11月15日のルヴァンカップ準々決勝第2戦・横浜F・マリノス戦を3対2の勝利として更新。実際の開始時刻・入場者数・得点・先発・全ベンチ・交代・警告を反映。松村のアシストは植田、植田の得点は自身のシュートのこぼれ球、チャヴリッチは自らの奪取からの得点のためアシストなし。相手選手IDはnullで記録。作者コメントも追加。

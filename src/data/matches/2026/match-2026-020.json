@@ -4,18 +4,162 @@
   "competition": "2026/27明治安田J1リーグ",
   "round": "第15節",
   "date": "2026-11-20",
-  "kickoffTime": "19:00",
+  "kickoffTime": "19:03",
   "venue": "メルカリスタジアム",
   "homeAway": "HOME",
-  "opponent": { "opponentId": "shimizu-s-pulse", "name": "清水エスパルス" },
-  "status": "SCHEDULED",
+  "opponent": {
+    "opponentId": "shimizu-s-pulse",
+    "name": "清水エスパルス"
+  },
+  "status": "FINISHED",
   "matchDuration": 90,
-  "score": null,
-  "result": null,
-  "attendance": null,
-  "goals": [],
-  "startingPlayers": [],
-  "substitutePlayers": [],
-  "substitutions": [],
-  "cards": []
+  "score": {
+    "kashima": 1,
+    "opponent": 1
+  },
+  "result": "DRAW",
+  "attendance": 14759,
+  "goals": [
+    {
+      "minute": 73,
+      "additionalTime": null,
+      "team": "OPPONENT",
+      "scorerPlayerId": null,
+      "assistPlayerId": null,
+      "goalType": "NORMAL"
+    },
+    {
+      "minute": 88,
+      "additionalTime": null,
+      "team": "KASHIMA",
+      "scorerPlayerId": "player-009",
+      "assistPlayerId": null,
+      "goalType": "NORMAL"
+    }
+  ],
+  "startingPlayers": [
+    {
+      "playerId": "player-001",
+      "position": "GK"
+    },
+    {
+      "playerId": "player-023",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-055",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-005",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-007",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-006",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-008",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-027",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-017",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-024",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-009",
+      "position": "FW"
+    }
+  ],
+  "substitutePlayers": [
+    {
+      "playerId": "player-021",
+      "entered": false
+    },
+    {
+      "playerId": "player-004",
+      "entered": false
+    },
+    {
+      "playerId": "player-028",
+      "entered": false
+    },
+    {
+      "playerId": "player-032",
+      "entered": true
+    },
+    {
+      "playerId": "player-010",
+      "entered": true
+    },
+    {
+      "playerId": "player-042",
+      "entered": false
+    },
+    {
+      "playerId": "player-030",
+      "entered": true
+    },
+    {
+      "playerId": "player-034",
+      "entered": true
+    },
+    {
+      "playerId": "player-077",
+      "entered": true
+    }
+  ],
+  "substitutions": [
+    {
+      "minute": 65,
+      "additionalTime": null,
+      "playerOutId": "player-024",
+      "playerInId": "player-077"
+    },
+    {
+      "minute": 78,
+      "additionalTime": null,
+      "playerOutId": "player-006",
+      "playerInId": "player-010"
+    },
+    {
+      "minute": 78,
+      "additionalTime": null,
+      "playerOutId": "player-023",
+      "playerInId": "player-032"
+    },
+    {
+      "minute": 78,
+      "additionalTime": null,
+      "playerOutId": "player-017",
+      "playerInId": "player-034"
+    },
+    {
+      "minute": 87,
+      "additionalTime": null,
+      "playerOutId": "player-008",
+      "playerInId": "player-030"
+    }
+  ],
+  "cards": [
+    {
+      "minute": 86,
+      "additionalTime": null,
+      "team": "OPPONENT",
+      "playerId": null,
+      "type": "YELLOW"
+    }
+  ]
 }

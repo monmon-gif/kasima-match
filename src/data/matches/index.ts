@@ -24,6 +24,9 @@ import match023 from './2026/match-2026-023.json';
 import match024 from './2026/match-2026-024.json';
 import match025 from './2026/match-2026-025.json';
 import match026 from './2026/match-2026-026.json';
+import match027 from './2026/match-2026-027.json';
+import match028 from './2026/match-2026-028.json';
+import match029 from './2026/match-2026-029.json';
 import type { Match } from '@/types/match';
 
 export const matches = [
@@ -53,4 +56,7 @@ export const matches = [
   match024,
   match025,
   match026,
+  match027,
+  match028,
+  match029,
 ] as Match[];
