@@ -1,131 +1,158 @@
 {
   "season": 2026,
   "competition": "2026/27明治安田J1リーグ",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-11-29",
   "teams": [
     {
       "teamId": "fc-tokyo",
       "name": "FC東京",
       "wins": 11,
-      "draws": 4,
+      "draws": 5,
       "losses": 1,
-      "goalsFor": 38,
-      "goalsAgainst": 10
+      "goalsFor": 39,
+      "goalsAgainst": 11
+    },
+    {
+      "teamId": "kashiwa-reysol",
+      "name": "柏レイソル",
+      "wins": 11,
+      "draws": 1,
+      "losses": 4,
+      "goalsFor": 34,
+      "goalsAgainst": 22
+    },
+    {
+      "teamId": "machida-zelvia",
+      "name": "FC町田ゼルビア",
+      "wins": 9,
+      "draws": 6,
+      "losses": 1,
+      "goalsFor": 34,
+      "goalsAgainst": 11
     },
     {
       "teamId": "sanfrecce-hiroshima",
       "name": "サンフレッチェ広島",
       "wins": 9,
       "draws": 5,
-      "losses": 2,
-      "goalsFor": 36,
-      "goalsAgainst": 14
+      "losses": 3,
+      "goalsFor": 37,
+      "goalsAgainst": 17
     },
     {
-      "teamId": "kashiwa-reysol",
-      "name": "柏レイソル",
-      "wins": 10,
-      "draws": 1,
+      "teamId": "vissel-kobe",
+      "name": "ヴィッセル神戸",
+      "wins": 9,
+      "draws": 3,
       "losses": 4,
-      "goalsFor": 31,
-      "goalsAgainst": 21
-    },
-    {
-      "teamId": "machida-zelvia",
-      "name": "FC町田ゼルビア",
-      "wins": 8,
-      "draws": 6,
-      "losses": 1,
-      "goalsFor": 30,
-      "goalsAgainst": 10
+      "goalsFor": 27,
+      "goalsAgainst": 17
     },
     {
       "teamId": "kawasaki-frontale",
       "name": "川崎フロンターレ",
       "wins": 8,
       "draws": 4,
-      "losses": 4,
-      "goalsFor": 31,
-      "goalsAgainst": 25
-    },
-    {
-      "teamId": "vissel-kobe",
-      "name": "ヴィッセル神戸",
-      "wins": 8,
-      "draws": 3,
-      "losses": 4,
-      "goalsFor": 24,
-      "goalsAgainst": 16
+      "losses": 5,
+      "goalsFor": 32,
+      "goalsAgainst": 27
     },
     {
       "teamId": "yokohama-f-marinos",
       "name": "横浜F・マリノス",
       "wins": 6,
-      "draws": 8,
+      "draws": 9,
       "losses": 2,
-      "goalsFor": 25,
-      "goalsAgainst": 18
+      "goalsFor": 26,
+      "goalsAgainst": 19
     },
     {
       "teamId": "kashima-antlers",
       "name": "鹿島アントラーズ",
       "wins": 7,
-      "draws": 3,
+      "draws": 4,
       "losses": 5,
-      "goalsFor": 30,
-      "goalsAgainst": 25
+      "goalsFor": 31,
+      "goalsAgainst": 26
     },
     {
       "teamId": "fagiano-okayama",
       "name": "ファジアーノ岡山",
       "wins": 7,
-      "draws": 2,
+      "draws": 3,
       "losses": 7,
-      "goalsFor": 19,
-      "goalsAgainst": 22
+      "goalsFor": 20,
+      "goalsAgainst": 23
     },
     {
       "teamId": "urawa-red-diamonds",
       "name": "浦和レッズ",
       "wins": 7,
       "draws": 2,
-      "losses": 7,
+      "losses": 8,
       "goalsFor": 26,
-      "goalsAgainst": 33
+      "goalsAgainst": 34
     },
     {
       "teamId": "kyoto-sanga",
       "name": "京都サンガF.C.",
-      "wins": 5,
+      "wins": 6,
       "draws": 4,
       "losses": 6,
-      "goalsFor": 21,
-      "goalsAgainst": 24
+      "goalsFor": 25,
+      "goalsAgainst": 25
     },
     {
       "teamId": "nagoya-grampus",
       "name": "名古屋グランパス",
-      "wins": 5,
+      "wins": 6,
       "draws": 3,
       "losses": 8,
-      "goalsFor": 17,
+      "goalsFor": 18,
       "goalsAgainst": 24
+    },
+    {
+      "teamId": "mito-hollyhock",
+      "name": "水戸ホーリーホック",
+      "wins": 5,
+      "draws": 3,
+      "losses": 9,
+      "goalsFor": 16,
+      "goalsAgainst": 27
+    },
+    {
+      "teamId": "shimizu-s-pulse",
+      "name": "清水エスパルス",
+      "wins": 5,
+      "draws": 3,
+      "losses": 9,
+      "goalsFor": 12,
+      "goalsAgainst": 26
     },
     {
       "teamId": "cerezo-osaka",
       "name": "セレッソ大阪",
       "wins": 4,
       "draws": 6,
-      "losses": 6,
-      "goalsFor": 18,
-      "goalsAgainst": 30
+      "losses": 7,
+      "goalsFor": 19,
+      "goalsAgainst": 34
     },
     {
       "teamId": "jef-united-chiba",
       "name": "ジェフユナイテッド千葉",
       "wins": 4,
       "draws": 4,
-      "losses": 8,
+      "losses": 9,
+      "goalsFor": 19,
+      "goalsAgainst": 29
+    },
+    {
+      "teamId": "gamba-osaka",
+      "name": "ガンバ大阪",
+      "wins": 3,
+      "draws": 6,
+      "losses": 7,
       "goalsFor": 18,
       "goalsAgainst": 26
     },
@@ -134,44 +161,17 @@
       "name": "東京ヴェルディ",
       "wins": 3,
       "draws": 6,
-      "losses": 7,
-      "goalsFor": 12,
-      "goalsAgainst": 23
-    },
-    {
-      "teamId": "mito-hollyhock",
-      "name": "水戸ホーリーホック",
-      "wins": 4,
-      "draws": 3,
-      "losses": 9,
-      "goalsFor": 15,
+      "losses": 8,
+      "goalsFor": 13,
       "goalsAgainst": 27
-    },
-    {
-      "teamId": "shimizu-s-pulse",
-      "name": "清水エスパルス",
-      "wins": 4,
-      "draws": 3,
-      "losses": 9,
-      "goalsFor": 11,
-      "goalsAgainst": 26
     },
     {
       "teamId": "v-varen-nagasaki",
       "name": "V・ファーレン長崎",
       "wins": 3,
       "draws": 5,
-      "losses": 8,
+      "losses": 9,
       "goalsFor": 18,
-      "goalsAgainst": 24
-    },
-    {
-      "teamId": "gamba-osaka",
-      "name": "ガンバ大阪",
-      "wins": 2,
-      "draws": 6,
-      "losses": 7,
-      "goalsFor": 16,
       "goalsAgainst": 25
     },
     {
@@ -179,9 +179,9 @@
       "name": "アビスパ福岡",
       "wins": 2,
       "draws": 2,
-      "losses": 12,
+      "losses": 13,
       "goalsFor": 15,
-      "goalsAgainst": 28
+      "goalsAgainst": 29
     }
   ]
 }

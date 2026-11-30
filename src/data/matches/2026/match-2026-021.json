@@ -1,22 +1,193 @@
 {
   "matchId": "match-2026-021",
   "season": 2026,
-  "authorAttendancePlanned": true,
+  "authorAttended": true,
   "competition": "2026/27明治安田J1リーグ",
   "round": "第17節",
   "date": "2026-11-28",
-  "kickoffTime": "15:00",
+  "kickoffTime": "15:03",
   "venue": "メルカリスタジアム",
   "homeAway": "HOME",
-  "opponent": { "opponentId": "fagiano-okayama", "name": "ファジアーノ岡山" },
-  "status": "SCHEDULED",
+  "opponent": {
+    "opponentId": "fagiano-okayama",
+    "name": "ファジアーノ岡山"
+  },
+  "status": "FINISHED",
   "matchDuration": 90,
-  "score": null,
-  "result": null,
-  "attendance": null,
-  "goals": [],
-  "startingPlayers": [],
-  "substitutePlayers": [],
-  "substitutions": [],
-  "cards": []
+  "score": {
+    "kashima": 1,
+    "opponent": 1
+  },
+  "result": "DRAW",
+  "attendance": 24422,
+  "goals": [
+    {
+      "minute": 65,
+      "additionalTime": null,
+      "team": "KASHIMA",
+      "scorerPlayerId": "player-055",
+      "assistPlayerId": "player-010",
+      "goalType": "NORMAL"
+    },
+    {
+      "minute": 90,
+      "additionalTime": 1,
+      "team": "OPPONENT",
+      "scorerPlayerId": null,
+      "assistPlayerId": null,
+      "goalType": "OWN_GOAL"
+    }
+  ],
+  "startingPlayers": [
+    {
+      "playerId": "player-001",
+      "position": "GK"
+    },
+    {
+      "playerId": "player-004",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-007",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-023",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-055",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-006",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-008",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-017",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-027",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-009",
+      "position": "FW"
+    },
+    {
+      "playerId": "player-077",
+      "position": "FW"
+    }
+  ],
+  "substitutePlayers": [
+    {
+      "playerId": "player-021",
+      "entered": false
+    },
+    {
+      "playerId": "player-005",
+      "entered": false
+    },
+    {
+      "playerId": "player-028",
+      "entered": false
+    },
+    {
+      "playerId": "player-032",
+      "entered": true
+    },
+    {
+      "playerId": "player-010",
+      "entered": true
+    },
+    {
+      "playerId": "player-024",
+      "entered": false
+    },
+    {
+      "playerId": "player-030",
+      "entered": true
+    },
+    {
+      "playerId": "player-034",
+      "entered": true
+    },
+    {
+      "playerId": "player-040",
+      "entered": true
+    }
+  ],
+  "substitutions": [
+    {
+      "minute": 46,
+      "additionalTime": null,
+      "playerOutId": "player-077",
+      "playerInId": "player-040"
+    },
+    {
+      "minute": 63,
+      "additionalTime": null,
+      "playerOutId": "player-017",
+      "playerInId": "player-030"
+    },
+    {
+      "minute": 63,
+      "additionalTime": null,
+      "playerOutId": "player-008",
+      "playerInId": "player-010"
+    },
+    {
+      "minute": 86,
+      "additionalTime": null,
+      "playerOutId": "player-009",
+      "playerInId": "player-032"
+    },
+    {
+      "minute": 90,
+      "additionalTime": 2,
+      "playerOutId": "player-027",
+      "playerInId": "player-034"
+    }
+  ],
+  "cards": [
+    {
+      "minute": 11,
+      "additionalTime": null,
+      "team": "OPPONENT",
+      "playerId": null,
+      "type": "YELLOW"
+    },
+    {
+      "minute": 37,
+      "additionalTime": null,
+      "team": "OPPONENT",
+      "playerId": null,
+      "type": "YELLOW"
+    },
+    {
+      "minute": 51,
+      "additionalTime": null,
+      "team": "OPPONENT",
+      "playerId": null,
+      "type": "YELLOW"
+    },
+    {
+      "minute": 88,
+      "additionalTime": null,
+      "team": "KASHIMA",
+      "playerId": "player-023",
+      "type": "YELLOW"
+    }
+  ],
+  "authorComment": {
+    "summary": "組み立ては良い。もっとシュートが見たかった",
+    "goodPoint": "攻撃の組み立て方は良いし、見ていて楽しいサッカーだった。ボール保持率も高かったように感じた。",
+    "badPoint": "ボールは持てていたけど、シュートが少ない印象だった。きれいに崩してゴールを取ろうとしすぎているように見えた。最後の判定には言いたいこともあるけど、その前に2点、3点と決めていればいい試合だったし、勝ち切れなかったのは自分たちのせい。ただ、レフェリングに一貫性がなかったとは思う。最後のプレーがファウルなら、前半に鹿島が倒された場面もファウルだったと思う。Fuck.",
+    "expectation": "引いた相手には、まずシュートを打って守備ラインを上げさせるのがいいと思った。こういう場面で、プロの選手たちがどんなことを考えてプレーしているのか気になる。"
+  }
 }
