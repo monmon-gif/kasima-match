@@ -4,21 +4,200 @@
   "competition": "2026/27明治安田J1リーグ",
   "round": "第18節",
   "date": "2026-12-05",
-  "kickoffTime": "13:00",
+  "kickoffTime": "13:03",
   "venue": "フクダ電子アリーナ",
   "homeAway": "AWAY",
   "opponent": {
     "opponentId": "jef-united-chiba",
     "name": "ジェフユナイテッド千葉"
   },
-  "status": "SCHEDULED",
+  "status": "FINISHED",
   "matchDuration": 90,
-  "score": null,
-  "result": null,
-  "attendance": null,
-  "goals": [],
-  "startingPlayers": [],
-  "substitutePlayers": [],
-  "substitutions": [],
-  "cards": []
+  "score": {
+    "kashima": 2,
+    "opponent": 3
+  },
+  "result": "LOSE",
+  "attendance": 16354,
+  "goals": [
+    {
+      "minute": 42,
+      "additionalTime": null,
+      "team": "KASHIMA",
+      "scorerPlayerId": "player-023",
+      "assistPlayerId": "player-006",
+      "goalType": "NORMAL"
+    },
+    {
+      "minute": 45,
+      "additionalTime": null,
+      "team": "OPPONENT",
+      "scorerPlayerId": null,
+      "assistPlayerId": null,
+      "goalType": "NORMAL"
+    },
+    {
+      "minute": 50,
+      "additionalTime": null,
+      "team": "OPPONENT",
+      "scorerPlayerId": null,
+      "assistPlayerId": null,
+      "goalType": "NORMAL"
+    },
+    {
+      "minute": 90,
+      "additionalTime": 3,
+      "team": "KASHIMA",
+      "scorerPlayerId": "player-032",
+      "assistPlayerId": null,
+      "goalType": "NORMAL"
+    },
+    {
+      "minute": 90,
+      "additionalTime": 5,
+      "team": "OPPONENT",
+      "scorerPlayerId": null,
+      "assistPlayerId": null,
+      "goalType": "NORMAL"
+    }
+  ],
+  "startingPlayers": [
+    {
+      "playerId": "player-001",
+      "position": "GK"
+    },
+    {
+      "playerId": "player-004",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-007",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-023",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-055",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-006",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-008",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-017",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-027",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-009",
+      "position": "FW"
+    },
+    {
+      "playerId": "player-040",
+      "position": "FW"
+    }
+  ],
+  "substitutePlayers": [
+    {
+      "playerId": "player-021",
+      "entered": false
+    },
+    {
+      "playerId": "player-005",
+      "entered": false
+    },
+    {
+      "playerId": "player-032",
+      "entered": true
+    },
+    {
+      "playerId": "player-010",
+      "entered": true
+    },
+    {
+      "playerId": "player-018",
+      "entered": true
+    },
+    {
+      "playerId": "player-024",
+      "entered": true
+    },
+    {
+      "playerId": "player-030",
+      "entered": false
+    },
+    {
+      "playerId": "player-034",
+      "entered": false
+    },
+    {
+      "playerId": "player-077",
+      "entered": true
+    }
+  ],
+  "substitutions": [
+    {
+      "minute": 60,
+      "additionalTime": null,
+      "playerOutId": "player-017",
+      "playerInId": "player-077"
+    },
+    {
+      "minute": 60,
+      "additionalTime": null,
+      "playerOutId": "player-006",
+      "playerInId": "player-010"
+    },
+    {
+      "minute": 72,
+      "additionalTime": null,
+      "playerOutId": "player-027",
+      "playerInId": "player-018"
+    },
+    {
+      "minute": 72,
+      "additionalTime": null,
+      "playerOutId": "player-008",
+      "playerInId": "player-024"
+    },
+    {
+      "minute": 86,
+      "additionalTime": null,
+      "playerOutId": "player-023",
+      "playerInId": "player-032"
+    }
+  ],
+  "cards": [
+    {
+      "minute": 23,
+      "additionalTime": null,
+      "team": "KASHIMA",
+      "playerId": "player-004",
+      "type": "YELLOW"
+    },
+    {
+      "minute": 33,
+      "additionalTime": null,
+      "team": "KASHIMA",
+      "playerId": "player-006",
+      "type": "YELLOW"
+    },
+    {
+      "minute": 90,
+      "additionalTime": null,
+      "team": "OPPONENT",
+      "playerId": null,
+      "type": "YELLOW"
+    }
+  ]
 }
