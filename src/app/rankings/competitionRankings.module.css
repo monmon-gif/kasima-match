@@ -1,0 +1,22 @@
+.competitions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  height: auto;
+  margin-bottom: 24px;
+}
+
+.competitions a {
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.competitions a[aria-current='page'] {
+  border-color: var(--red);
+  background: var(--red);
+  color: #fff;
+}
