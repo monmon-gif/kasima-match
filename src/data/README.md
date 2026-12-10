@@ -1,5 +1,9 @@
 # JSONデータの書き方
 
+## 2026年12月10日の更新
+
+- `match-2026-030` に12月9日の天皇杯ラウンド16・セレッソ大阪戦を追加。吉田湊海の先制点はヤン マテウスのパスから、松村優太の追加点はこぼれ球から。ハーフタイムの交代は46分として記録。[JFA試合結果](https://www.jfa.jp/match/emperorscup_2026/match_page/m74.html)・[公式記録PDF](https://www.jfa.jp/match/emperorscup_2026/schedule_result/pdf/m74.pdf)
+
 ## 2026年11月26日の更新
 
 - 順位表は[Jリーグ公式順位表](https://www.jleague.jp/j1/standings/2026-27/)の2026年11月25日21:59更新（第16節の11月25日開催分終了時点）に基づき、全20クラブの勝敗・得失点を反映。
