@@ -1,0 +1,25 @@
+{
+  "matchId": "match-2026-043",
+  "season": 2026,
+  "competition": "2026/27明治安田J1リーグ",
+  "round": "第32節",
+  "date": "2027-04-29",
+  "kickoffTime": "15:00",
+  "venue": "メルカリスタジアム",
+  "homeAway": "HOME",
+  "opponent": {
+    "opponentId": "vissel-kobe",
+    "name": "ヴィッセル神戸"
+  },
+  "status": "SCHEDULED",
+  "matchDuration": 90,
+  "score": null,
+  "result": null,
+  "attendance": null,
+  "goals": [],
+  "startingPlayers": [],
+  "substitutePlayers": [],
+  "substitutions": [],
+  "cards": [],
+  "scheduleNote": "鹿島または神戸がACLエリート準々決勝に進出した場合は5月19日（水）19:00に変更"
+}

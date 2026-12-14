@@ -1,0 +1,24 @@
+{
+  "matchId": "match-2026-047",
+  "season": 2026,
+  "competition": "2026/27明治安田J1リーグ",
+  "round": "第36節",
+  "date": "2027-05-22",
+  "kickoffTime": "14:00",
+  "venue": "MUFGスタジアム",
+  "homeAway": "AWAY",
+  "opponent": {
+    "opponentId": "avispa-fukuoka",
+    "name": "アビスパ福岡"
+  },
+  "status": "SCHEDULED",
+  "matchDuration": 90,
+  "score": null,
+  "result": null,
+  "attendance": null,
+  "goals": [],
+  "startingPlayers": [],
+  "substitutePlayers": [],
+  "substitutions": [],
+  "cards": []
+}

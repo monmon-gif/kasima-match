@@ -1,0 +1,24 @@
+{
+  "matchId": "match-2026-040",
+  "season": 2026,
+  "competition": "2026/27明治安田J1リーグ",
+  "round": "第29節",
+  "date": "2027-04-10",
+  "kickoffTime": "14:00",
+  "venue": "豊田スタジアム",
+  "homeAway": "AWAY",
+  "opponent": {
+    "opponentId": "nagoya-grampus",
+    "name": "名古屋グランパス"
+  },
+  "status": "SCHEDULED",
+  "matchDuration": 90,
+  "score": null,
+  "result": null,
+  "attendance": null,
+  "goals": [],
+  "startingPlayers": [],
+  "substitutePlayers": [],
+  "substitutions": [],
+  "cards": []
+}

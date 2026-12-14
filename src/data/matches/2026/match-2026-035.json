@@ -1,0 +1,28 @@
+{
+  "matchId": "match-2026-035",
+  "season": 2026,
+  "competition": "2026/27明治安田J1リーグ",
+  "round": "第24節",
+  "date": "2027-03-05",
+  "kickoffTime": "",
+  "venue": "メルカリスタジアム",
+  "homeAway": "HOME",
+  "opponent": {
+    "opponentId": "jef-united-chiba",
+    "name": "ジェフユナイテッド千葉"
+  },
+  "status": "SCHEDULED",
+  "matchDuration": 90,
+  "score": null,
+  "result": null,
+  "attendance": null,
+  "goals": [],
+  "startingPlayers": [],
+  "substitutePlayers": [],
+  "substitutions": [],
+  "cards": [],
+  "dateCandidates": [
+    "2027-03-05",
+    "2027-03-06"
+  ]
+}

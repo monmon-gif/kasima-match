@@ -1,0 +1,24 @@
+{
+  "matchId": "match-2026-037",
+  "season": 2026,
+  "competition": "2026/27明治安田J1リーグ",
+  "round": "第26節",
+  "date": "2027-04-07",
+  "kickoffTime": "19:00",
+  "venue": "メルカリスタジアム",
+  "homeAway": "HOME",
+  "opponent": {
+    "opponentId": "sanfrecce-hiroshima",
+    "name": "サンフレッチェ広島"
+  },
+  "status": "SCHEDULED",
+  "matchDuration": 90,
+  "score": null,
+  "result": null,
+  "attendance": null,
+  "goals": [],
+  "startingPlayers": [],
+  "substitutePlayers": [],
+  "substitutions": [],
+  "cards": []
+}

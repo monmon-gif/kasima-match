@@ -1,5 +1,12 @@
 # JSONデータの書き方
 
+## 2026年12月14日の更新
+
+- 2026/27シーズンの2027年開催分として[J1第21〜38節](https://www.jleague.jp/img/pdf/2026_1211_j1.pdf)と[ACLエリート第7・8節](https://www.antlers.co.jp/pages/acl-elite-2026-27)を追加。[鹿島公式の注記](https://www.antlers.co.jp/pages/tickets)に従い、候補日は dateCandidates、開催条件は scheduleNote、時刻未定は空文字で記録。
+
+- 広島戦は[鹿島公式記録](https://www.antlers.co.jp/blogs/games/20260616133047)と[Jリーグ公式記録](https://www.jleague.jp/match/j1/2026/121305/)を参照。開始時刻とアシストはJリーグの記録を採用。
+- [公式日程](https://www.jleague.jp/club/kashima/day/)に沿って天皇杯準々決勝の清水戦を追加。メルカリスタジアム開催で鹿島はアウェイ扱い。全20クラブの[順位表](https://www.jleague.jp/j1/standings/)を12月13日17時31分時点に更新。
+
 ## 2026年12月10日の更新
 
 - `match-2026-030` に12月9日の天皇杯ラウンド16・セレッソ大阪戦を追加。吉田湊海の先制点はヤン マテウスのパスから、松村優太の追加点はこぼれ球から。ハーフタイムの交代は46分として記録。[JFA試合結果](https://www.jfa.jp/match/emperorscup_2026/match_page/m74.html)・[公式記録PDF](https://www.jfa.jp/match/emperorscup_2026/schedule_result/pdf/m74.pdf)

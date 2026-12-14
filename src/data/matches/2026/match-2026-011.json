@@ -4,21 +4,185 @@
   "competition": "2026/27明治安田J1リーグ",
   "round": "第19節",
   "date": "2026-12-13",
-  "kickoffTime": "14:00",
+  "kickoffTime": "14:04",
   "venue": "エディオンピースウイング広島",
   "homeAway": "AWAY",
   "opponent": {
     "opponentId": "sanfrecce-hiroshima",
     "name": "サンフレッチェ広島"
   },
-  "status": "SCHEDULED",
+  "status": "FINISHED",
   "matchDuration": 90,
-  "score": null,
-  "result": null,
-  "attendance": null,
-  "goals": [],
-  "startingPlayers": [],
-  "substitutePlayers": [],
-  "substitutions": [],
-  "cards": []
+  "score": {
+    "kashima": 1,
+    "opponent": 3
+  },
+  "result": "LOSE",
+  "attendance": 26699,
+  "goals": [
+    {
+      "minute": 45,
+      "additionalTime": null,
+      "team": "KASHIMA",
+      "scorerPlayerId": "player-018",
+      "assistPlayerId": "player-040",
+      "goalType": "NORMAL"
+    },
+    {
+      "minute": 54,
+      "additionalTime": null,
+      "team": "OPPONENT",
+      "scorerPlayerId": null,
+      "assistPlayerId": null,
+      "goalType": "PENALTY"
+    },
+    {
+      "minute": 77,
+      "additionalTime": null,
+      "team": "OPPONENT",
+      "scorerPlayerId": null,
+      "assistPlayerId": null,
+      "goalType": "NORMAL"
+    },
+    {
+      "minute": 79,
+      "additionalTime": null,
+      "team": "OPPONENT",
+      "scorerPlayerId": null,
+      "assistPlayerId": null,
+      "goalType": "NORMAL"
+    }
+  ],
+  "startingPlayers": [
+    {
+      "playerId": "player-001",
+      "position": "GK"
+    },
+    {
+      "playerId": "player-023",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-055",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-035",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-007",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-010",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-008",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-018",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-027",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-009",
+      "position": "FW"
+    },
+    {
+      "playerId": "player-040",
+      "position": "FW"
+    }
+  ],
+  "substitutePlayers": [
+    {
+      "playerId": "player-021",
+      "entered": false
+    },
+    {
+      "playerId": "player-004",
+      "entered": true
+    },
+    {
+      "playerId": "player-005",
+      "entered": false
+    },
+    {
+      "playerId": "player-032",
+      "entered": false
+    },
+    {
+      "playerId": "player-037",
+      "entered": true
+    },
+    {
+      "playerId": "player-017",
+      "entered": true
+    },
+    {
+      "playerId": "player-024",
+      "entered": false
+    },
+    {
+      "playerId": "player-030",
+      "entered": true
+    },
+    {
+      "playerId": "player-077",
+      "entered": true
+    }
+  ],
+  "substitutions": [
+    {
+      "minute": 61,
+      "additionalTime": null,
+      "playerOutId": "player-040",
+      "playerInId": "player-077"
+    },
+    {
+      "minute": 70,
+      "additionalTime": null,
+      "playerOutId": "player-018",
+      "playerInId": "player-004"
+    },
+    {
+      "minute": 82,
+      "additionalTime": null,
+      "playerOutId": "player-009",
+      "playerInId": "player-030"
+    },
+    {
+      "minute": 82,
+      "additionalTime": null,
+      "playerOutId": "player-023",
+      "playerInId": "player-037"
+    },
+    {
+      "minute": 82,
+      "additionalTime": null,
+      "playerOutId": "player-008",
+      "playerInId": "player-017"
+    }
+  ],
+  "cards": [
+    {
+      "minute": 67,
+      "additionalTime": null,
+      "team": "KASHIMA",
+      "playerId": "player-008",
+      "type": "YELLOW"
+    },
+    {
+      "minute": 69,
+      "additionalTime": null,
+      "team": "KASHIMA",
+      "playerId": "player-077",
+      "type": "YELLOW"
+    }
+  ]
 }

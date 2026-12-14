@@ -1,0 +1,25 @@
+{
+  "matchId": "match-2026-045",
+  "season": 2026,
+  "competition": "2026/27明治安田J1リーグ",
+  "round": "第34節",
+  "date": "2027-05-09",
+  "kickoffTime": "",
+  "venue": "メルカリスタジアム",
+  "homeAway": "HOME",
+  "opponent": {
+    "opponentId": "kawasaki-frontale",
+    "name": "川崎フロンターレ"
+  },
+  "status": "SCHEDULED",
+  "matchDuration": 90,
+  "score": null,
+  "result": null,
+  "attendance": null,
+  "goals": [],
+  "startingPlayers": [],
+  "substitutePlayers": [],
+  "substitutions": [],
+  "cards": [],
+  "scheduleNote": "ルヴァンカップ決勝進出クラブの試合は5月12日（水）19:00に変更"
+}

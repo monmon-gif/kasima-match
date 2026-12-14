@@ -1,0 +1,24 @@
+{
+  "matchId": "match-2026-033",
+  "season": 2026,
+  "competition": "2026/27明治安田J1リーグ",
+  "round": "第22節",
+  "date": "2027-02-20",
+  "kickoffTime": "14:25",
+  "venue": "埼玉スタジアム2002",
+  "homeAway": "AWAY",
+  "opponent": {
+    "opponentId": "urawa-red-diamonds",
+    "name": "浦和レッズ"
+  },
+  "status": "SCHEDULED",
+  "matchDuration": 90,
+  "score": null,
+  "result": null,
+  "attendance": null,
+  "goals": [],
+  "startingPlayers": [],
+  "substitutePlayers": [],
+  "substitutions": [],
+  "cards": []
+}

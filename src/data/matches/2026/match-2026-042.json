@@ -1,0 +1,25 @@
+{
+  "matchId": "match-2026-042",
+  "season": 2026,
+  "competition": "2026/27明治安田J1リーグ",
+  "round": "第31節",
+  "date": "2027-04-24",
+  "kickoffTime": "15:00",
+  "venue": "メルカリスタジアム",
+  "homeAway": "HOME",
+  "opponent": {
+    "opponentId": "kyoto-sanga",
+    "name": "京都サンガF.C."
+  },
+  "status": "SCHEDULED",
+  "matchDuration": 90,
+  "score": null,
+  "result": null,
+  "attendance": null,
+  "goals": [],
+  "startingPlayers": [],
+  "substitutePlayers": [],
+  "substitutions": [],
+  "cards": [],
+  "scheduleNote": "鹿島がACLエリート準々決勝に進出した場合は4月1日（木）19:00に変更"
+}

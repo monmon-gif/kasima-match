@@ -39,6 +39,7 @@ export function MatchCard({ match }: MatchCardProps) {
       <p className="date">
         {formatMatchDate(match.date, match.dateCandidates)}　
         {match.kickoffTime || '時刻未定'}
+        {match.scheduleNote && <><br />※ {match.scheduleNote}</>}
       </p>
 
       <div className="scoreline">

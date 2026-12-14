@@ -1,0 +1,24 @@
+{
+  "matchId": "match-2026-039",
+  "season": 2026,
+  "competition": "2026/27明治安田J1リーグ",
+  "round": "第28節",
+  "date": "2027-04-04",
+  "kickoffTime": "15:00",
+  "venue": "メルカリスタジアム",
+  "homeAway": "HOME",
+  "opponent": {
+    "opponentId": "yokohama-f-marinosu",
+    "name": "横浜F・マリノス"
+  },
+  "status": "SCHEDULED",
+  "matchDuration": 90,
+  "score": null,
+  "result": null,
+  "attendance": null,
+  "goals": [],
+  "startingPlayers": [],
+  "substitutePlayers": [],
+  "substitutions": [],
+  "cards": []
+}

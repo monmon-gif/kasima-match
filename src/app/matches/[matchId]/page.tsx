@@ -34,6 +34,7 @@ export default async function MatchDetail({ params }: MatchDetailProps) {
         <p>
           {match.kickoffTime ? `${match.kickoffTime} KICK OFF` : '時刻未定'} ·{' '}
           {match.venue}
+          {match.scheduleNote && <><br />※ {match.scheduleNote}</>}
         </p>
       </div>
 

@@ -28,6 +28,27 @@ import match027 from './2026/match-2026-027.json';
 import match028 from './2026/match-2026-028.json';
 import match029 from './2026/match-2026-029.json';
 import match030 from './2026/match-2026-030.json';
+import match031 from './2026/match-2026-031.json';
+import match032 from './2026/match-2026-032.json';
+import match033 from './2026/match-2026-033.json';
+import match034 from './2026/match-2026-034.json';
+import match035 from './2026/match-2026-035.json';
+import match036 from './2026/match-2026-036.json';
+import match037 from './2026/match-2026-037.json';
+import match038 from './2026/match-2026-038.json';
+import match039 from './2026/match-2026-039.json';
+import match040 from './2026/match-2026-040.json';
+import match041 from './2026/match-2026-041.json';
+import match042 from './2026/match-2026-042.json';
+import match043 from './2026/match-2026-043.json';
+import match044 from './2026/match-2026-044.json';
+import match045 from './2026/match-2026-045.json';
+import match046 from './2026/match-2026-046.json';
+import match047 from './2026/match-2026-047.json';
+import match048 from './2026/match-2026-048.json';
+import match049 from './2026/match-2026-049.json';
+import match050 from './2026/match-2026-050.json';
+import match051 from './2026/match-2026-051.json';
 import type { Match } from '@/types/match';
 
 export const matches = [
@@ -61,4 +82,25 @@ export const matches = [
   match028,
   match029,
   match030,
+  match031,
+  match032,
+  match033,
+  match034,
+  match035,
+  match036,
+  match037,
+  match038,
+  match039,
+  match040,
+  match041,
+  match042,
+  match043,
+  match044,
+  match045,
+  match046,
+  match047,
+  match048,
+  match049,
+  match050,
+  match051,
 ] as Match[];

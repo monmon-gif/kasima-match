@@ -1,0 +1,24 @@
+{
+  "matchId": "match-2026-050",
+  "season": 2026,
+  "competition": "2026/27 AFCチャンピオンズリーグElite",
+  "round": "リーグステージ 第7節 東地区",
+  "date": "2027-02-09",
+  "kickoffTime": "19:00",
+  "venue": "大田ワールドカップ・スタジアム",
+  "homeAway": "AWAY",
+  "opponent": {
+    "opponentId": "daejeon-hana-citizen",
+    "name": "大田ハナ・シチズン"
+  },
+  "status": "SCHEDULED",
+  "matchDuration": 90,
+  "score": null,
+  "result": null,
+  "attendance": null,
+  "goals": [],
+  "startingPlayers": [],
+  "substitutePlayers": [],
+  "substitutions": [],
+  "cards": []
+}

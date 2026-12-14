@@ -1,0 +1,24 @@
+{
+  "matchId": "match-2026-046",
+  "season": 2026,
+  "competition": "2026/27明治安田J1リーグ",
+  "round": "第35節",
+  "date": "2027-05-15",
+  "kickoffTime": "15:00",
+  "venue": "PEACE STADIUM Connected by SoftBank",
+  "homeAway": "AWAY",
+  "opponent": {
+    "opponentId": "v-varen-nagasaki",
+    "name": "V・ファーレン長崎"
+  },
+  "status": "SCHEDULED",
+  "matchDuration": 90,
+  "score": null,
+  "result": null,
+  "attendance": null,
+  "goals": [],
+  "startingPlayers": [],
+  "substitutePlayers": [],
+  "substitutions": [],
+  "cards": []
+}

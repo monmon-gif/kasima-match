@@ -1,0 +1,24 @@
+{
+  "matchId": "match-2026-031",
+  "season": 2026,
+  "competition": "天皇杯 JFA 第106回全日本サッカー選手権大会",
+  "round": "準々決勝",
+  "date": "2026-12-23",
+  "kickoffTime": "19:00",
+  "venue": "メルカリスタジアム",
+  "homeAway": "AWAY",
+  "opponent": {
+    "opponentId": "shimizu-s-pulse",
+    "name": "清水エスパルス"
+  },
+  "status": "SCHEDULED",
+  "matchDuration": 90,
+  "score": null,
+  "result": null,
+  "attendance": null,
+  "goals": [],
+  "startingPlayers": [],
+  "substitutePlayers": [],
+  "substitutions": [],
+  "cards": []
+}
