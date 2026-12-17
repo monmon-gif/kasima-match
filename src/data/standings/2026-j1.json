@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "competition": "2026/27明治安田J1リーグ",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-16",
   "teams": [
     {
       "teamId": "fc-tokyo",
@@ -17,18 +17,18 @@
       "name": "柏レイソル",
       "wins": 12,
       "draws": 2,
-      "losses": 4,
+      "losses": 5,
       "goalsFor": 35,
-      "goalsAgainst": 22
+      "goalsAgainst": 23
     },
     {
       "teamId": "machida-zelvia",
       "name": "FC町田ゼルビア",
       "wins": 10,
       "draws": 7,
-      "losses": 1,
+      "losses": 2,
       "goalsFor": 37,
-      "goalsAgainst": 13
+      "goalsAgainst": 14
     },
     {
       "teamId": "sanfrecce-hiroshima",
@@ -67,6 +67,15 @@
       "goalsAgainst": 28
     },
     {
+      "teamId": "kashima-antlers",
+      "name": "鹿島アントラーズ",
+      "wins": 8,
+      "draws": 4,
+      "losses": 7,
+      "goalsFor": 35,
+      "goalsAgainst": 32
+    },
+    {
       "teamId": "fagiano-okayama",
       "name": "ファジアーノ岡山",
       "wins": 7,
@@ -74,15 +83,6 @@
       "losses": 7,
       "goalsFor": 21,
       "goalsAgainst": 24
-    },
-    {
-      "teamId": "kashima-antlers",
-      "name": "鹿島アントラーズ",
-      "wins": 7,
-      "draws": 4,
-      "losses": 7,
-      "goalsFor": 34,
-      "goalsAgainst": 32
     },
     {
       "teamId": "urawa-red-diamonds",
@@ -112,6 +112,15 @@
       "goalsAgainst": 29
     },
     {
+      "teamId": "gamba-osaka",
+      "name": "ガンバ大阪",
+      "wins": 5,
+      "draws": 7,
+      "losses": 7,
+      "goalsFor": 20,
+      "goalsAgainst": 26
+    },
+    {
       "teamId": "jef-united-chiba",
       "name": "ジェフユナイテッド千葉",
       "wins": 6,
@@ -137,15 +146,6 @@
       "losses": 9,
       "goalsFor": 18,
       "goalsAgainst": 29
-    },
-    {
-      "teamId": "gamba-osaka",
-      "name": "ガンバ大阪",
-      "wins": 4,
-      "draws": 7,
-      "losses": 7,
-      "goalsFor": 19,
-      "goalsAgainst": 26
     },
     {
       "teamId": "cerezo-osaka",

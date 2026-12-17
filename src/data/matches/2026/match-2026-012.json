@@ -4,21 +4,149 @@
   "competition": "2026/27明治安田J1リーグ",
   "round": "第16節",
   "date": "2026-12-16",
-  "kickoffTime": "19:00",
+  "kickoffTime": "19:04",
   "venue": "メルカリスタジアム",
   "homeAway": "HOME",
   "opponent": {
     "opponentId": "fc-machida-zelvia",
     "name": "FC町田ゼルビア"
   },
-  "status": "SCHEDULED",
+  "status": "FINISHED",
   "matchDuration": 90,
-  "score": null,
-  "result": null,
-  "attendance": null,
-  "goals": [],
-  "startingPlayers": [],
-  "substitutePlayers": [],
-  "substitutions": [],
-  "cards": []
+  "score": {
+    "kashima": 1,
+    "opponent": 0
+  },
+  "result": "WIN",
+  "attendance": 11142,
+  "goals": [
+    {
+      "minute": 67,
+      "additionalTime": null,
+      "team": "KASHIMA",
+      "scorerPlayerId": "player-009",
+      "assistPlayerId": "player-005",
+      "goalType": "NORMAL"
+    }
+  ],
+  "startingPlayers": [
+    {
+      "playerId": "player-001",
+      "position": "GK"
+    },
+    {
+      "playerId": "player-004",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-005",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-007",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-023",
+      "position": "DF"
+    },
+    {
+      "playerId": "player-006",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-008",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-017",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-027",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-035",
+      "position": "MF"
+    },
+    {
+      "playerId": "player-077",
+      "position": "FW"
+    }
+  ],
+  "substitutePlayers": [
+    {
+      "playerId": "player-021",
+      "entered": false
+    },
+    {
+      "playerId": "player-037",
+      "entered": true
+    },
+    {
+      "playerId": "player-055",
+      "entered": false
+    },
+    {
+      "playerId": "player-010",
+      "entered": false
+    },
+    {
+      "playerId": "player-024",
+      "entered": false
+    },
+    {
+      "playerId": "player-009",
+      "entered": true
+    },
+    {
+      "playerId": "player-018",
+      "entered": false
+    },
+    {
+      "playerId": "player-030",
+      "entered": false
+    },
+    {
+      "playerId": "player-034",
+      "entered": false
+    }
+  ],
+  "substitutions": [
+    {
+      "minute": 61,
+      "additionalTime": null,
+      "playerOutId": "player-017",
+      "playerInId": "player-009"
+    },
+    {
+      "minute": 79,
+      "additionalTime": null,
+      "playerOutId": "player-077",
+      "playerInId": "player-037"
+    }
+  ],
+  "cards": [
+    {
+      "minute": 21,
+      "additionalTime": null,
+      "team": "OPPONENT",
+      "playerId": null,
+      "type": "YELLOW"
+    },
+    {
+      "minute": 59,
+      "additionalTime": null,
+      "team": "KASHIMA",
+      "playerId": "player-035",
+      "type": "YELLOW"
+    }
+  ],
+  "authorComment": {
+    "summary": "リーグ戦で勝ったのは6試合ぶり。長かった。早川が止めて、レオ・セアラが決める。やっぱりこれが鹿島だと思ってしまう。ジレンマやね。",
+    "goodPoint": "久しぶりに「25年式」の早川が見られた！ レオ・セアラも、リーグ戦の折り返しでこれだけ決めているのはやっぱりすごい。個人的には、関川が本当によく戦っていたと思う。ファンから厳しい声も上がっているけど、これからの鹿島を支えていくのは関川だと思っている。今日の戦いぶりを見て、キャプテンにふさわしい選手だと改めて感じた。",
+    "badPoint": "昨シーズンは、こういう勝ち方に再現性はないんじゃないかと思っていた。今シーズンは再現性のある勝ち方を模索して、今の順位。そこで久しぶりにつかんだ勝利が、昨シーズンと同じ勝ち方だった。自分としては、今シーズンここまでのサッカーは見ていて楽しい。ボールを持ちながら、狙いどおりの形を何度もつくって勝てるのが理想だけど、なかなか勝てていないのも事実。どっちがいいんだろう。鬼木さんも、スタッフも選手も、難しい時期だよね。",
+    "expectation": "ロドリゲス監督が柏でやっているようなサッカーで上位に行くには、数年は必要だと思う。それは柏自身が証明している。戦術については、鬼木さんの考えを信じよう。次も頼むぞ、鹿島。バモス！"
+  }
 }
